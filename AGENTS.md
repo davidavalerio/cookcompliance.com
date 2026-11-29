@@ -1,6 +1,6 @@
 # cookcompliance.com
 
-The Cook Compliance Solutions website: one screen in the refined brand (white ground, black type, red as accent only). David and Alma's business; David runs the site. The design record is the Claude Design canvas "Cook Website Options" (https://claude.ai/artifact/HYufQeJNFpSjM2u7sNBk9Q), whose Option A is the live page; the earlier multi-section design is the artboards in the Drive at `Administrative/David/Branding/source/website/` (`Main.dc.html` desktop, `Phone.dc.html` phone). The brand rules and voice are in the Cook Design System and `Branding/README.md`. Change the live site here, in the repo; a redesign starts on the canvas, a copy or layout fix starts here.
+The Cook Compliance Solutions website: one screen in the refined brand (white ground, black type, red as accent only). David and Alma's business; David runs the site. The design record is the design page "Cook Website Options" (https://mini.tail6bc577.ts.net:8444/cook-website-options/), whose Option A is the live page; the earlier multi-section design is the artboards in the Drive at `Administrative/David/Branding/source/website/` (`Main.dc.html` desktop, `Phone.dc.html` phone). The brand rules and voice are in the Cook Design System (files in the Cook folder's `.claude/templates/`) and `Branding/README.md`. Change the live site here, in the repo; a redesign starts on the design page, a copy or layout fix starts here.
 
 ## Stack
 
