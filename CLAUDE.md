@@ -21,7 +21,7 @@ David's cuts from the earlier design: Why Cook?, the black sign-off band, the au
 
 ## Deployment
 
-GitHub Pages from `main`, repo `davidavalerio/cookcompliance.com`. `/deploy` ships changes. HTTPS is enforced in the Pages settings.
+GitHub Pages from `main`, repo `davidavalerio/cookcompliance.com`. `_config.yml` keeps the instruction files (`CLAUDE.md`, `AGENTS.md`, `HISTORY.md`) out of the published site. `/deploy` ships changes. HTTPS is enforced in the Pages settings.
 
 ## Domain
 
